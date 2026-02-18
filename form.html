@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrada de dados HTML</title>
+</head>
+<body>
+    <header>
+        <h1>Formulário HTML</h1>
+    </header>
+
+    <main>
+        <section>
+            <h4>Propriedades mais usadas:</h4>
+            <ul>
+                <li>Maxlength</li>
+                <ul><li>Máximo de caracteres</li></ul>
+                <br>
+                <li>Minlength</li>
+                <ul><li>Mínimo de caracteres</li></ul>
+                <br>
+                <li>Placeholder</li>
+                <ul><li>Texto de ajuda</li></ul>
+                <br>
+                <li>min / max</li>
+                <ul><li>Valores mínimo e máximo</li></ul>    
+            </ul>
+        </section>
+
+        <section>
+            <h4>Formulário</h4>
+            <form action="#">
+                <div>
+                    <label for="campo2">Nome completo</label>
+                    <input type="text" 
+                    name="campo2" 
+                    id="campo2" 
+                    maxlength="500" 
+                    minlength="20" 
+                    required placeholder="Digite aqui">
+                </div>
+
+                <div>
+                    <label for="campo1">Escolha um número entre 20 até 500</label>
+                    <input type="number" 
+                    name="campo1" 
+                    id="campo1" 
+                    max="500" 
+                    min="20" 
+                    required placeholder="Digite Aqui">
+                </div>
+
+                <br>
+                <div>
+                    <p>Você faria um formulário igual a esse?</p>
+
+                    <input type="checkbox" name="campo4" id="campo4a" value="Sim">
+                    <label for="campo4a">Sim</label>
+
+                    <input type="checkbox" name="campo4" id="campo4b" value="Talvez">
+                    <label for="campo4b">Talvez</label>
+
+                    <input type="checkbox" name="campo4" id="campo4c" value="Não">
+                    <label for="campo4c">Não</label>
+                </div>
+
+                <br>
+
+                <div>
+                    <p>Você gostou desse formulário?????????????????</p>
+
+                    <input type="radio" name="resposta" id="op1" value="Com certeza">
+                    <label for="op1">Com certeza</label>
+
+                    <input type="radio" name="resposta" id="op2" value="Sim">
+                    <label for="op2">Sim</label>
+
+                    <input type="radio" name="resposta" id="op3" value="Claro">
+                    <label for="op3">Claro</label>
+                </div>
+
+
+                <br>
+
+                <div>
+                    <p>Qual dia você está respondendo esse formulário?</p>
+                    <input type="date" name="campo10" id="campo3" min="2026-02-18" max="2027-02-18">
+                </div>
+
+                <br>
+
+                <input type="reset" value="Limpar">
+                <input type="submit" value="Enviar">
+                
+            </form>
+        </section>
+    </main>
+    <br>
+    <a href="index.html">Voltar para index</a>
+</body>
+</html>

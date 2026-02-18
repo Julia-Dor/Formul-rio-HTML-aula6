@@ -1,0 +1,183 @@
+/* ===== Reset básico ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Corpo ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #333;
+    padding: 30px;
+}
+
+/* ===== Títulos principais fora do card ===== */
+body > h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* ===== Container padrão ===== */
+main,
+body > pre {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ===== Card branco ===== */
+pre,
+main {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Texto dentro do pre ===== */
+pre {
+    font-family: Arial, Helvetica, sans-serif;
+    white-space: pre-wrap;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* ===== Reset básico ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Corpo da página ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #333;
+    padding: 30px;
+}
+
+/* ===== Container principal ===== */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Header ===== */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+/* ===== Seções ===== */
+section {
+    margin-bottom: 30px;
+}
+
+h4 {
+    margin-bottom: 15px;
+    color: #2a5298;
+}
+
+/* ===== Lista ===== */
+ul {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+ul ul {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* ===== Formulário ===== */
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* ===== Inputs gerais ===== */
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+/* ===== Efeito foco ===== */
+input:focus {
+    border-color: #2a5298;
+    outline: none;
+    box-shadow: 0 0 5px rgba(42, 82, 152, 0.4);
+}
+
+/* ===== Checkbox e radio ===== */
+input[type="checkbox"],
+input[type="radio"] {
+    margin-right: 5px;
+    margin-left: 10px;
+}
+
+/* ===== Botões ===== */
+input[type="submit"],
+input[type="reset"] {
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+input[type="submit"] {
+    background-color: #2a5298;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #1e3c72;
+}
+
+input[type="reset"] {
+    background-color: #ccc;
+}
+
+input[type="reset"]:hover {
+    background-color: #999;
+    color: white;
+}
+
+/* ===== Link ===== */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
